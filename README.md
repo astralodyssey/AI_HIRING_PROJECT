@@ -68,5 +68,5 @@ streamlit run app.py
 
 \## 👨‍💻 Author
 
-Your Name
+SATYAA
 
